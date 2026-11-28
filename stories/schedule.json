@@ -1,6 +1,14 @@
 {
   "nights": [
     {
+      "date": "2026-11-28",
+      "ids": [
+        "goose-to-market-and-other-trotting-rhymes",
+        "aesop-the-bundle-of-sticks",
+        "potter-mrs-tittlemouse"
+      ]
+    },
+    {
       "date": "2026-11-27",
       "ids": [
         "goose-pussy-cat-and-other-kitten-rhymes",

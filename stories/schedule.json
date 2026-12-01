@@ -1,6 +1,14 @@
 {
   "nights": [
     {
+      "date": "2026-11-30",
+      "ids": [
+        "goose-old-king-cole-and-other-rhymes",
+        "aesop-the-plane-tree",
+        "potter-two-bad-mice"
+      ]
+    },
+    {
       "date": "2026-11-29",
       "ids": [
         "goose-rain-rain-and-other-weather-rhymes",

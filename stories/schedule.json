@@ -1,6 +1,14 @@
 {
   "nights": [
     {
+      "date": "2026-12-02",
+      "ids": [
+        "goose-polly-put-the-kettle-on-and-other-rhymes",
+        "aesop-the-fox-and-the-grapes",
+        "burgess-peter-rabbit-plays-a-joke"
+      ]
+    },
+    {
       "date": "2026-11-30",
       "ids": [
         "goose-old-king-cole-and-other-rhymes",

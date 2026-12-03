@@ -1,6 +1,14 @@
 {
   "nights": [
     {
+      "date": "2026-12-03",
+      "ids": [
+        "goose-little-miss-muffet-and-other-rhymes",
+        "aesop-the-lark-and-her-young-ones",
+        "burgess-johnny-chuck-finds-the-best-thing-in-the-world"
+      ]
+    },
+    {
       "date": "2026-12-02",
       "ids": [
         "goose-polly-put-the-kettle-on-and-other-rhymes",

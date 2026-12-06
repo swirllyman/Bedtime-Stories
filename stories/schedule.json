@@ -1,6 +1,14 @@
 {
   "nights": [
     {
+      "date": "2026-12-06",
+      "ids": [
+        "goose-baa-baa-black-sheep-and-other-rhymes",
+        "aesop-the-mole-and-his-mother",
+        "burgess-jerry-muskrat-s-party"
+      ]
+    },
+    {
       "date": "2026-12-05",
       "ids": [
         "goose-pat-a-cake-and-other-clapping-rhymes",

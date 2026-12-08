@@ -1,6 +1,14 @@
 {
   "nights": [
     {
+      "date": "2026-12-07",
+      "ids": [
+        "goose-wee-willie-winkie-and-other-rhymes",
+        "aesop-the-north-wind-and-the-sun",
+        "burgess-how-reddy-fox-was-surprised"
+      ]
+    },
+    {
       "date": "2026-12-06",
       "ids": [
         "goose-baa-baa-black-sheep-and-other-rhymes",

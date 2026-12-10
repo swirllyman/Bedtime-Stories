@@ -1,6 +1,14 @@
 {
   "nights": [
     {
+      "date": "2026-12-09",
+      "ids": [
+        "goose-mary-mary-and-other-garden-rhymes",
+        "potter-peter-rabbit",
+        "burgess-billy-mink-s-swimming-party"
+      ]
+    },
+    {
       "date": "2026-12-08",
       "ids": [
         "goose-little-robin-redbreast-and-other-bird-rhymes",

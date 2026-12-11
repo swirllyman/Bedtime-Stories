@@ -1,6 +1,14 @@
 {
   "nights": [
     {
+      "date": "2026-12-10",
+      "ids": [
+        "goose-hickory-dickory-dock-and-other-counting-rhymes",
+        "aesop-the-crow-and-the-pitcher",
+        "potter-mrs-tiggy-winkle"
+      ]
+    },
+    {
       "date": "2026-12-09",
       "ids": [
         "goose-mary-mary-and-other-garden-rhymes",

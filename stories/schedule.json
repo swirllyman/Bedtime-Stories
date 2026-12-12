@@ -1,6 +1,14 @@
 {
   "nights": [
     {
+      "date": "2026-12-11",
+      "ids": [
+        "goose-hey-diddle-diddle-and-other-rhymes",
+        "aesop-the-fox-and-the-crow",
+        "burgess-the-wilful-little-breeze"
+      ]
+    },
+    {
       "date": "2026-12-10",
       "ids": [
         "goose-hickory-dickory-dock-and-other-counting-rhymes",

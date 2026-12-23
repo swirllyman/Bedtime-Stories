@@ -1,6 +1,14 @@
 {
   "nights": [
     {
+      "date": "2026-12-23",
+      "ids": [
+        "goose-little-robin-redbreast-and-other-bird-rhymes",
+        "aesop-the-plane-tree",
+        "burgess-little-joe-otter-s-slippery-slide"
+      ]
+    },
+    {
       "date": "2026-12-22",
       "ids": [
         "goose-wee-willie-winkie-and-other-rhymes",
